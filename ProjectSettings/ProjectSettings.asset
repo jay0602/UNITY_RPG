@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!129 &1
+PlayerSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 28
+  productGUID: be2d881e32ecb9e5772789f306ce1f1d
+  companyName: Courtyard
+  productName: Courtyard
+  defaultScreenWidth: 1280
+  defaultScreenHeight: 720
+  fullScreenMode: 3
+  resizableWindow: 1
+  runInBackground: 0
+  m_ActiveColorSpace: 0
+  activeInputHandler: 0
+  usePlayerLog: 1
